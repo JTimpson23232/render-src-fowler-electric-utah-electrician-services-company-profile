@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fowler-electric-utah-electrician-services-company-profile.onrender.com/sitemap.xml
